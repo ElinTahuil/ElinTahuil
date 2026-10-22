@@ -8,7 +8,7 @@ Técnica en Desarrollo de Software (egreso 2026) con más de 10 años de experie
 - **Otros:** APIs REST, API de WhatsApp Business, Flask, Linux (Debian, en formación)
 
 ## Proyectos
-- **CRM de WhatsApp:** extracto del código de un CRM propio con turnos y gestión de contactos.
+- [**CRM de WhatsApp**](https://github.com/ElinTahuil/luzzi-whatsapp-crm-demo): extracto del código de un CRM propio con turnos y gestión de contactos (Node.js, Express, MySQL).
 
 ## Contacto
 tahuilelin@gmail.com
